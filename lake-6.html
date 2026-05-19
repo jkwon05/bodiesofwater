@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lake 6 — Manmade Bodies of Water</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="left">
+    <span class="brand-mark">Bodies of Water</span>
+  </div>
+  <nav>
+    <a href="index.html">Index</a>
+    <a href="lake-6.html" class="is-active">Lake 6</a>
+    <a href="northern-channel.html">Northern Channel</a>
+  </nav>
+</header>
+
+<main class="detail">
+
+  <!-- HERO -->
+  <section class="detail-hero">
+    <div class="left">
+      <div class="eyebrow rise d1">01</div>
+      <h1 class="rise d2">Lake <em>6</em></h1>
+      <p class="lede rise d3">
+        <em>Lake 6</em>&nbsp;&nbsp;is an enclosed body of water, yet it is not stagnant, as a measured volume of seawater is drawn in monthly from the Northern Channel to maintain salinity and dissolved oxygen above estuarine thresholds (crucial environmental, physical, or biological thresholds within a coastal water body where marine and riverine systems merge).
+      </p>
+
+      <div class="specs rise d4">
+        <div><div class="k">Surface Area</div><div class="v"><em>0.24</em> km²</div></div>
+        <div><div class="k">Perimeter</div><div class="v"><em>2.61</em> km</div></div>
+        <div><div class="k">Mean Depth</div><div class="v"><em>3.4</em> m</div></div>
+        <div><div class="k">Max Depth</div><div class="v"><em>2.5</em> m</div></div>
+        <div><div class="k">Volume</div><div class="v"><em>816 000</em> m³</div></div>
+        <div><div class="k">Salinity</div><div class="v"><em>27.4</em> ‰</div></div>
+      </div>
+    </div>
+
+    <div class="right rise d4">
+      <div class="figure-label">
+        <span>Aerial View</span>
+      </div>
+      <div class="plan-svg" data-vector="lake6" data-fill="ink"></div>
+    </div>
+  </section>
+
+  <!-- DEPTH -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ I &nbsp;·&nbsp; Depth Profile</div>
+    </div>
+
+    <div class="depth-vis">
+      <div class="depth-chart">
+        <div class="depth-chart-header">
+          <span>West Bank to East Bank</span>
+        </div>
+        <svg id="depth-chart-svg" viewBox="0 0 800 380" preserveAspectRatio="none"></svg>
+      </div>
+
+      <div class="depth-controls">
+        <h4>Reading</h4>
+        <div class="depth-readout">
+          <div class="row"><span>Position</span><span class="val" id="depth-pos">0 m</span></div>
+          <div class="row" style="border-top:1px solid var(--rule-soft); margin-top: 8px; padding-top: 8px;">
+            <span>Depth</span>
+          </div>
+          <div style="display:flex; align-items:baseline;">
+            <span class="big-val" id="depth-val">0.00</span>
+            <span class="big-val-unit">m below MSL</span>
+          </div>
+          <div class="row" style="margin-top: 18px;"><span>Substrate</span><span class="val" id="depth-sub" style="font-size:11px;">Embankment</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGES -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ II &nbsp;·&nbsp; Annual Stage</div>
+      <div>
+      </div>
+    </div>
+
+    <div class="stages" id="stages-strip">
+      <div class="stage is-active" data-level="68">
+        <div class="stage-num"><span>01</span><span>↻</span></div>
+        <h4>Cold Reserve</h4>
+        <div class="stage-range">Jan — Mar</div>
+        <div class="water-bar"><div class="water-fill" style="height:68%"></div></div>
+        <p>The tidal gates are closed, and Lake is held at +0.68 meters to absorb weather conditions such as Spring snowmelt and early-season rainfall.</p>
+      </div>
+      <div class="stage" data-level="42">
+        <div class="stage-num"><span>02</span><span>↻</span></div>
+        <h4>Draw-Down</h4>
+        <div class="stage-range">Apr — Jun</div>
+        <div class="water-bar"><div class="water-fill" style="height:42%"></div></div>
+        <p>Water is released during Pre-monsoon states, and the volume is drawn down by around 18% to create capacity in preparation for summer storm flows.</p>
+      </div>
+      <div class="stage" data-level="92">
+        <div class="stage-num"><span>03</span><span>↻</span></div>
+        <h4>Monsoon Peak</h4>
+        <div class="stage-range">Jul — Sep</div>
+        <div class="water-bar"><div class="water-fill" style="height:92%"></div></div>
+        <p>Rainy conditions are at their peak as the Lake reaches its annual maximum, causing overflow weir discharges to the channel.</p>
+      </div>
+      <div class="stage" data-level="55">
+        <div class="stage-num"><span>04</span><span>↻</span></div>
+        <h4>Winter Hold</h4>
+        <div class="stage-range">Oct — Dec</div>
+        <div class="water-bar"><div class="water-fill" style="height:55%"></div></div>
+        <p>The lake's water level is stabilized, allowing ice to form along the lake's margins.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXCHANGE -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ III &nbsp;·&nbsp; Seawater Exchange</div>
+      </div>
+    </div>
+
+    <div class="exchange">
+      <div class="exchange-diagram">
+        <span class="diagram-label tl">Exchange Loop</span>
+        &nbsp;
+        <span class="diagram-label br">Monthly cycle</span>
+        &nbsp;
+        <svg id="lake6-exchange" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+
+      <div class="exchange-table">
+        <div class="row">
+          <div class="k">Intake Volume<span class="sub">From Northern Channel</span></div>
+          <div class="v">48 200<span class="unit">m³ / mo</span></div>
+        </div>
+        <div class="row is-highlight">
+          <div class="k">Exchange Rate<span class="sub">% of total volume / month</span></div>
+          <div class="v">5.9<span class="unit">%</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Residence Time<span class="sub">Mean</span></div>
+          <div class="v">17<span class="unit">months</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Salinity Variance<span class="sub">Annual range</span></div>
+          <div class="v">±2.1<span class="unit">‰</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Tidal Gate Cycles<span class="sub">Operations / year</span></div>
+          <div class="v">84<span class="unit"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Return strip -->
+  <div class="return-strip">
+    <a href="index.html">
+      <svg viewBox="0 0 18 8" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(180deg);">
+        <path d="M0 4 H16 M12 0 L17 4 L12 8" stroke="currentColor" stroke-width="1.2" fill="none"/>
+      </svg>
+      Return to Index
+    </a>
+    <div class="other-link">
+      <span class="tag">Next vessel</span>
+      <a href="northern-channel.html">Northern Channel  →</a>
+    </div>
+  </div>
+
+</main>
+
+<script src="vectors.js"></script>
+<script src="app.js"></script>
+<script>
+  // build Lake 6 specific visualizations
+  document.addEventListener('DOMContentLoaded', () => {
+    drawDepthProfile('depth-chart-svg', {
+      points: [
+        // [position 0-1, depth 0-1 where 1 = deepest], for a U-ish basin with two troughs
+        [0.00, 0.00], [0.04, 0.08], [0.10, 0.22], [0.16, 0.42],
+        [0.22, 0.58], [0.30, 0.74], [0.38, 0.86], [0.46, 0.95],
+        [0.52, 1.00], [0.60, 0.92], [0.68, 0.78], [0.74, 0.62],
+        [0.80, 0.48], [0.86, 0.32], [0.92, 0.18], [0.96, 0.08], [1.00, 0.00]
+      ],
+      transectMeters: 1830,
+      maxDepth: 2.5,
+      onMove: (pos, depth) => {
+        document.getElementById('depth-pos').textContent =
+          Math.round(pos * 1830) + ' m';
+        document.getElementById('depth-val').textContent = depth.toFixed(2);
+        const sub = document.getElementById('depth-sub');
+        if (depth < 0.5) sub.textContent = 'Embankment';
+        else if (depth < 2.5) sub.textContent = 'Reed Shelf';
+        else if (depth < 4.5) sub.textContent = 'Silt Bed';
+        else sub.textContent = 'Central Trough';
+      }
+    });
+
+    drawExchangeDiagram('lake6-exchange', 'closed');
+    initStages('stages-strip');
+  });
+</script>
+</body>
+</html>

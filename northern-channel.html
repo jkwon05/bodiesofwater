@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Northern Channel — Manmade Bodies of Water</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="left">
+    <span class="brand-mark">Bodies of Water</span>
+  </div>
+  <nav>
+    <a href="index.html">Index</a>
+    <a href="lake-6.html">Lake 6</a>
+    <a href="northern-channel.html" class="is-active">Northern Channel</a>
+  </nav>
+</header>
+
+<main class="detail">
+
+  <!-- HERO -->
+  <section class="detail-hero">
+    <div class="left">
+      <div class="eyebrow rise d1">02</div>
+      <h1 class="rise d2">Northern<br/><em>Channel</em></h1>
+      <p class="lede rise d3">
+        
+The <em>Songdo Northern Channel</em>&nbsp;&nbsp;is a 1.78 km linear waterway that connects the inland basins of Songdo International City to the Incheon Harbor. Its twin tidal gates, each located at each terminus, collect or release seawater based on a programmed schedule, exchanging the channel's volume roughly every nine days.
+      </p>
+
+      <div class="specs rise d4">
+        <div><div class="k">Length</div><div class="v"><em>1.78</em> km</div></div>
+        <div><div class="k">Mean Width</div><div class="v"><em>62</em> m</div></div>
+        <div><div class="k">Mean Depth</div><div class="v"><em>4.1</em> m</div></div>
+        <div><div class="k">Max Depth</div><div class="v"><em>3.5</em> m</div></div>
+        <div><div class="k">Volume</div><div class="v"><em>452 000</em> m³</div></div>
+        <div><div class="k">Salinity</div><div class="v"><em>31.2</em> ‰</div></div>
+      </div>
+    </div>
+
+    <div class="right rise d4">
+      <div class="figure-label">
+        <span>Aerial View</span>
+      </div>
+      <div class="plan-svg" data-vector="northern" data-fill="ink"></div>
+    </div>
+  </section>
+
+  <!-- DEPTH -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ I &nbsp;·&nbsp; Depth Profile</div>
+      <div>
+      </div>
+    </div>
+
+    <div class="depth-vis">
+      <div class="depth-chart">
+        <div class="depth-chart-header">
+          <span>Harbor Gate to Inland Gate</span>
+        </div>
+        <svg id="depth-chart-svg" viewBox="0 0 800 380" preserveAspectRatio="none"></svg>
+      </div>
+
+      <div class="depth-controls">
+        <h4>Reading</h4>
+        <div class="depth-readout">
+          <div class="row"><span>Position</span><span class="val" id="depth-pos">0 m</span></div>
+          <div class="row" style="border-top:1px solid var(--rule-soft); margin-top: 8px; padding-top: 8px;">
+            <span>Depth</span>
+          </div>
+          <div style="display:flex; align-items:baseline;">
+            <span class="big-val" id="depth-val">0.00</span>
+            <span class="big-val-unit">m below MSL</span>
+          </div>
+          <div class="row" style="margin-top: 18px;"><span>Zone</span><span class="val" id="depth-sub" style="font-size:11px;">Harbor Gate</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGES -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ II &nbsp;·&nbsp; Tidal Stage</div>
+    </div>
+
+    <div class="stages" id="stages-strip">
+      <div class="stage is-active" data-level="35">
+        <div class="stage-num"><span>01</span><span>↻</span></div>
+        <h4>Low Slack</h4>
+        <div class="stage-range">Day 1 · Hour 00</div>
+        <div class="water-bar"><div class="water-fill" style="height:35%"></div></div>
+        <p>The channel's two tidal gates are closed, and the channel is held at its minimum operating level prior to intake.</p>
+      </div>
+      <div class="stage" data-level="78">
+        <div class="stage-num"><span>02</span><span>↻</span></div>
+        <h4>Flood Intake</h4>
+        <div class="stage-range">Day 1 · Hour 06</div>
+        <div class="water-bar"><div class="water-fill" style="height:78%"></div></div>
+        <p>The Harbor gate opens on the flooding tide, and the Channel fills with fresh oceanic water within around six hours.</p>
+      </div>
+      <div class="stage" data-level="88">
+        <div class="stage-num"><span>03</span><span>↻</span></div>
+        <h4>High Hold</h4>
+        <div class="stage-range">Day 1 · Hour 12</div>
+        <div class="water-bar"><div class="water-fill" style="height:88%"></div></div>
+        <p>All gates, including the tidal and the Incheon Harbour, are closed at high water levels. The channel's volume circulates through Lake 6's inflow line.</p>
+      </div>
+      <div class="stage" data-level="45">
+        <div class="stage-num"><span>04</span><span>↻</span></div>
+        <h4>Ebb Release</h4>
+        <div class="stage-range">Day 1 · Hour 20</div>
+        <div class="water-bar"><div class="water-fill" style="height:45%"></div></div>
+        <p>The channel's Inland gate releases water on the ebbing tide, and spent water exits through the harbor channel.</p>
+        &nbsp;
+        <p><em>Ebb: Receding movement of the ocean tide</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXCHANGE -->
+  <section class="block">
+    <div class="block-header">
+      <div class="label">§ III &nbsp;·&nbsp; Seawater Exchange</div>
+      <div>
+      </div>
+    </div>
+
+    <div class="exchange">
+      <div class="exchange-diagram">
+        <span class="diagram-label tl">Exchange Loop</span>
+        &nbsp;
+        <span class="diagram-label br">9-day cycle</span>
+        &nbsp;
+        <svg id="nc-exchange" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+
+      <div class="exchange-table">
+        <div class="row">
+          <div class="k">Intake Volume<span class="sub">From Incheon Harbor</span></div>
+          <div class="v">312 000<span class="unit">m³ / cycle</span></div>
+        </div>
+        <div class="row is-highlight">
+          <div class="k">Exchange Rate<span class="sub">% of total volume / cycle</span></div>
+          <div class="v">69<span class="unit">%</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Residence Time<span class="sub">Mean</span></div>
+          <div class="v">9.4<span class="unit">days</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Salinity Variance<span class="sub">Annual range</span></div>
+          <div class="v">±0.9<span class="unit">‰</span></div>
+        </div>
+        <div class="row">
+          <div class="k">Tidal Gate Cycles<span class="sub">Operations / year</span></div>
+          <div class="v">316<span class="unit"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Return strip -->
+  <div class="return-strip">
+    <a href="index.html">
+      <svg viewBox="0 0 18 8" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(180deg);">
+        <path d="M0 4 H16 M12 0 L17 4 L12 8" stroke="currentColor" stroke-width="1.2" fill="none"/>
+      </svg>
+      Return to Index
+    </a>
+    <div class="other-link">
+      <span class="tag">Other vessel</span>
+      <a href="lake-6.html">←  Lake 6</a>
+    </div>
+  </div>
+
+</main>
+
+<script src="vectors.js"></script>
+<script src="app.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    drawDepthProfile('depth-chart-svg', {
+      // longer, gradually deepening profile with sub-troughs
+      points: [
+        [0.00, 1.00], [0.05, 0.96], [0.12, 0.88], [0.20, 0.82],
+        [0.28, 0.78], [0.36, 0.74], [0.44, 0.66], [0.52, 0.60],
+        [0.58, 0.55], [0.64, 0.50], [0.72, 0.46], [0.80, 0.40],
+        [0.86, 0.34], [0.92, 0.28], [0.96, 0.22], [1.00, 0.18]
+      ],
+      transectMeters: 1780,
+      maxDepth: 3.5,
+      onMove: (pos, depth) => {
+        document.getElementById('depth-pos').textContent =
+          Math.round(pos * 1780) + ' m';
+        document.getElementById('depth-val').textContent = depth.toFixed(2);
+        const sub = document.getElementById('depth-sub');
+        if (pos < 0.08) sub.textContent = 'Harbor Gate';
+        else if (pos < 0.4) sub.textContent = 'Outer Reach';
+        else if (pos < 0.7) sub.textContent = 'Mid Channel';
+        else if (pos < 0.92) sub.textContent = 'Inner Reach';
+        else sub.textContent = 'Inland Gate';
+      }
+    });
+
+    drawExchangeDiagram('nc-exchange', 'open');
+    initStages('stages-strip');
+  });
+</script>
+</body>
+</html>
